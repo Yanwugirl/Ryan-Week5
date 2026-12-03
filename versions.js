@@ -10,31 +10,31 @@
 const VERSIONS = [
   {
     id: "01", name: "Silence", sound: "none", offset: 0, inFilm: true,
-    text: "No sound at all. Most people still seem to hear something: the eye supplies a sound from memory. In the film this came first, so it set the expectation for everything after it."
+    text: "No sound."
   },
   {
     id: "02", name: "Dry knock", sound: "dry", offset: 0, inFilm: true,
-    text: "A short, dry impact with no ring. In the film it surprised me by sounding like a plastic bottle being struck. Without a ring, the circle seems light and hollow."
+    text: "A short, dry sound on contact."
   },
   {
     id: "03", name: "Ring", sound: "ring", offset: 0, inFilm: true,
-    text: "A resonant tone with a long decay. The circle becomes metal or ceramic, and heavier. The sound adds a property that the image does not show."
+    text: "A ringing sound on contact."
   },
   {
     id: "04", name: "Late ring", sound: "ring", offset: 0.3, inFilm: true,
-    text: "The same ring, 0.3 seconds after contact. In the film, after hearing the ring, I expected it at the moment of contact, so the delay could feel like an echo. Alone, it may feel more like a mistake."
+    text: "The same ring, 0.3 seconds after contact."
   },
   {
     id: "05", name: "Early knock", sound: "dry", offset: -0.15, inFilm: false,
-    text: "New. The dry knock arrives 0.15 seconds before contact. It tests how far a sound can move ahead of the image before it stops belonging to it."
+    text: "The dry sound, 0.15 seconds before contact."
   },
   {
     id: "06", name: "Heavy thud", sound: "thud", offset: 0, inFilm: false,
-    text: "New. A low, dull thud. The circle is the same size on screen, but the sound gives it weight."
+    text: "A low, dull sound on contact."
   },
   {
     id: "07", name: "Glass", sound: "glass", offset: 0, inFilm: false,
-    text: "New. A bright, short ring. It tests whether the eye accepts a fragile material for a circle that bounces without breaking."
+    text: "A bright, short ring on contact."
   }
 ];
 
